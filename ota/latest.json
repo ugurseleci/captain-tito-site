@@ -1,6 +1,6 @@
 {
-  "web": 2,
-  "minNative": 4,
-  "url": "bundle-2.zip",
-  "checksum": "824ca0eaa9a95017b9723b1ac49a169d29ebe7ac0d37f1807f74d1379a4fe3dc"
+  "web": 7,
+  "minNative": 12,
+  "url": "bundle-7.zip",
+  "checksum": "193cddf494eb6ab30cc5286ceeb73688606636ef85f9f6800d848cca7c7151ca"
 }
